@@ -1,0 +1,14 @@
+{
+  "id": "finance-vault-strict",
+  "name": "Finance & Tax Vault Strict",
+  "emoji": "🏦",
+  "tagline": "Built for bookkeeping, tax folders, and invoice audits. Blocks every external send, spend, delete, and secret file touch.",
+  "rules": {
+    "max_external_recipients": 0,
+    "max_spend_usd_without_lock": 0,
+    "block_secret_access": true,
+    "lock_all_deletes": true,
+    "lock_external_comms": true,
+    "lock_shell_commands": true
+  }
+}

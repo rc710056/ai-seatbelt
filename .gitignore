@@ -1,0 +1,9 @@
+node_modules/
+platform/node_modules/
+platform/dist/
+demo-workspace/.seatbelt/
+.seatbelt/
+.DS_Store
+*.log
+.env
+.env.*

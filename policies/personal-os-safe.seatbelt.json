@@ -1,0 +1,14 @@
+{
+  "id": "personal-os-safe",
+  "name": "Personal OS Safe (Recommended)",
+  "emoji": "🛡️",
+  "tagline": "Zero interruptions for reading & local drafts; automatic Time-Machine snapshots on edits; hard stop before emailing humans, spending money, or deleting files.",
+  "rules": {
+    "max_external_recipients": 1,
+    "max_spend_usd_without_lock": 0,
+    "block_secret_access": true,
+    "lock_all_deletes": true,
+    "lock_external_comms": true,
+    "lock_shell_commands": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "autonomous-overnight",
+  "name": "Overnight Draft Mode",
+  "emoji": "🌙",
+  "tagline": "Let agents organize notes and prepare drafts while you sleep—while physically locking all external messages, deletes, and payments until morning.",
+  "rules": {
+    "max_external_recipients": 0,
+    "max_spend_usd_without_lock": 0,
+    "block_secret_access": true,
+    "lock_all_deletes": true,
+    "lock_external_comms": true,
+    "lock_shell_commands": true
+  }
+}
